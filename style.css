@@ -1,0 +1,84 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e6f2fa;
+  color: #ffffff;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+
+.bingkai-hp {
+  width: 340px;
+  background-color: #141414;
+  border: 6px solid #f7f5f2;
+  border-radius: 36px;
+  padding: 16px 20px 26px 20px;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 680px;
+}
+
+.layar {
+  display: grid;
+  align-content: end;
+  text-align: right;
+  padding: 20px 6px 24px 6px;
+}
+
+.hitungan {
+  font-size: 16px;
+  color: #8c8c8c;
+  margin-bottom: 8px;
+}
+
+.hasil {
+  font-size: 36px;
+  font-weight: normal;
+  color: #ffffff;
+}
+
+
+.area-tombol {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.area-tombol button {
+  height: 62px;
+  background-color: #2b2b2b;
+  color: #e5e5e5;
+  border: none;
+  border-radius: 16px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.area-tombol button:hover {
+  background-color: #3a3a3a;
+}
+
+.area-tombol button:active {
+  background-color: #4a4a4a;
+}
+
+
+.area-tombol .sama-dengan {
+  grid-row: span 2;
+  height: auto;
+}
+
+.area-tombol .ikon-kecil {
+  font-size: 16px;
+  color: #a3a3a3;
+}
