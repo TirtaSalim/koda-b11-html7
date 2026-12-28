@@ -1,10 +1,8 @@
-
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-
 
 body {
   font-family: Arial, sans-serif;
@@ -16,8 +14,7 @@ body {
   padding: 24px;
 }
 
-
-.bingkai-hp {
+.phone-frame {
   width: 340px;
   background-color: #141414;
   border: 6px solid #f7f5f2;
@@ -28,33 +25,32 @@ body {
   min-height: 680px;
 }
 
-.layar {
+.display {
   display: grid;
   align-content: end;
   text-align: right;
   padding: 20px 6px 24px 6px;
 }
 
-.hitungan {
+.expression {
   font-size: 16px;
   color: #8c8c8c;
   margin-bottom: 8px;
 }
 
-.hasil {
+.result {
   font-size: 36px;
   font-weight: normal;
   color: #ffffff;
 }
 
-
-.area-tombol {
+.keypad {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 14px;
 }
 
-.area-tombol button {
+.keypad button {
   height: 62px;
   background-color: #2b2b2b;
   color: #e5e5e5;
@@ -64,21 +60,20 @@ body {
   cursor: pointer;
 }
 
-.area-tombol button:hover {
+.keypad button:hover {
   background-color: #3a3a3a;
 }
 
-.area-tombol button:active {
+.keypad button:active {
   background-color: #4a4a4a;
 }
 
-
-.area-tombol .sama-dengan {
+.keypad .equals {
   grid-row: span 2;
   height: auto;
 }
 
-.area-tombol .ikon-kecil {
+.keypad .small-icon {
   font-size: 16px;
   color: #a3a3a3;
 }
