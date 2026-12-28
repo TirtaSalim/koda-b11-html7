@@ -1,3 +1,3 @@
 ## add javascript dom to make the calculator interactive #
 
-<video controls src="20261228-1305-25.1213039.mp4" title="Title"></video>
+![calculator interactive](<Recording 2026-12-28 202802.gif>)
