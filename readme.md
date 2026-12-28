@@ -1,11 +1,3 @@
-# Calculator UI Design 
+## add javascript dom to make the calculator interactive #
 
-Latihan membuat desain kalkulator  dalam bingkai ponsel menggunakan HTML semantik dan CSS eksternal. Seluruh pengaturan tata letak di proyek ini menggunakan **CSS Grid** tanpa Flexbox.
-
-
-
-berikut tampilan kalkulatornya :
-![kalkulator](image.png)
-
-berikut refensi tampilan desain untuk membuat kalkulatornya :
-![refensi desain kalkulator](kalkulator.jpeg)
+<video controls src="20261228-1305-25.1213039.mp4" title="Title"></video>
