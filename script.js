@@ -1,39 +1,24 @@
-const calButton = document.querySelectorAll("button")
-const expression = document.querySelector(".expression")
-const result = document.querySelector(".result")
+$(function() {
+    let input = "";
+    $(".keypad button").on("click" , function() {
+        let val = $(this).text();
 
-calButton.forEach((btn) => {
-    btn.addEventListener("click", function (button) {
-        const press = button.target.textContent.trim()
-        if (expression.textContent === "0" && !isNaN(press)) {
-            expression.textContent = press
-        } else {
-            if (press === "AC") {
-                expression.textContent = "0"
-                result.textContent = "=0"
-            } else if (press === "⇄") {
-                if (expression.textContent[0] == "-") {
-                    expression.textContent = expression.textContent.slice(1)
-                } else if (!isNaN(expression.textContent)) {
-                    expression.textContent = "-" + expression.textContent
-                }
-            } else if (press === "⌫" && expression.textContent.length > 1) {
-                expression.textContent = expression.textContent.slice(0, -1)
-            } else if (press == "=") {
-                const expr = expression.textContent
-                    .replaceAll("÷", "/")
-                    .replaceAll("−", "-")
-                    .replaceAll("×", "*")
-                result.textContent = "=" + Function("return " + expr)()
-            } else if (press == "%") {
-                const expr = expression.textContent
-                    .replaceAll("÷", "/")
-                    .replaceAll("−", "-")
-                    .replaceAll("×", "*")
-                result.textContent = "=" + Function("return " + expr)() / 100
-            } else if (press !== "⌫") {
-                expression.textContent += press
+        if(val === "AC") {
+            input = "";
+            $(".result").text("=0")
+        }else if (val === "⌫") { 
+            input = input.slice(0, -1);
+        } else if(val === "=") {
+            try {
+                let expr = input.replace(/x/g, "*").replace(/-/g, "-").replace(/%/g, "/100").replace(/÷/g, "/");
+                $(".result").text("=" + eval(expr));
+            } catch{
+                $(".result").text("Error");
             }
+
+        } else if(val !== "⇄") {
+            input += val;
         }
-    })
-})
+        $(".expression").text(input || "0");
+    });
+});
